@@ -1,1 +1,3 @@
 optimize WizardryClientEventHandler fps performances
+
+Update WizardryUtilities
