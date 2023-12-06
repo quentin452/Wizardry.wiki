@@ -1,1 +1,1 @@
-t
+optimize WizardryClientEventHandler fps performances
